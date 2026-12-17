@@ -1,0 +1,7 @@
+# SnapCut runtime
+PySide6-Addons>=6.8      # pulls in PySide6-Essentials; Addons supplies QtMultimedia (playback preview)
+numpy>=2.0               # live preview colour pipeline (B&W / brightness / contrast LUTs)
+
+# Build & helper scripts (not imported by the app at runtime)
+Pillow>=10.0             # tools/make_icon.py, tools/make_screenshots.py helpers
+pyinstaller>=6.0         # build.ps1 portable build

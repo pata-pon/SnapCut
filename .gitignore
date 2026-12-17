@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Local app settings / exports
+snapcut_settings.json
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.gif
+*.mp3
+*.m4a
+!assets/sample.mp4
+
+# OS / editors
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
